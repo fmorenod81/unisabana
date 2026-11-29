@@ -308,6 +308,8 @@ cloudarch_20262.md
 
 [AWS Network Firewall](https://aws.amazon.com/network-firewall/)
 
+[AWS Builder Center >> AWS SSM - Session Manager](https://builder.aws.com/content/3KoIJYPBjE7oNNCA0CmqcZfnfIX/aws-ssm-session-manager)
+
 [Explanation for NODATA in VPC Flow Logs if there is no data](https://repost.aws/questions/QUzKO-doLkRieaf0zWSn1ahg/explanation-for-nodata-in-vpc-flow-logs-if-there-is-no-data)
 
 [Getting started with Reachability Analyzer](https://docs.aws.amazon.com/vpc/latest/reachability/getting-started.html)
@@ -372,6 +374,8 @@ cloudarch_20262.md
 
 [Using server-side encryption with customer-provided keys (SSE-C)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ServerSideEncryptionCustomerKeys.html)
 
+[Common Amazon Cognito scenarios](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-scenarios.html)
+
 ## Module 10 - Implementing Monitoring, Elasticity, and High Availability
 
 ![Mandatory](../../../img/mandatory.png)[Metrics concepts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)
@@ -383,6 +387,8 @@ cloudarch_20262.md
 ![Mandatory](../../../img/mandatory.png)[How step scaling for Application Auto Scaling works](https://docs.aws.amazon.com/autoscaling/application/userguide/step-scaling-policy-overview.html#step-scaling-how-it-works)
 
 [Managing performance and scaling for Aurora DB clusters](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Managing.Performance.html)
+
+[Cloud Intelligence Dashboards on AWS](https://docs.aws.amazon.com/solutions/advanced-cloud-observability-with-cloud-intelligence-dashboards-on-aws/)
 
 ![Mandatory](../../../img/mandatory.png)[What is DNS?](https://aws.amazon.com/route53/what-is-dns/)
 
@@ -411,8 +417,6 @@ cloudarch_20262.md
 [Example change sets for CloudFormation stacks](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-changesets-samples.html)
 
 [Embed stacks within other stacks using nested stacks](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-nested-stacks.html)
-
-[AWS Solutions Library](https://aws.amazon.com/solutions/)
 
 [AWS QuickStart, and now AWS Solutions Library](https://aws.amazon.com/solutions/)
 
@@ -536,7 +540,7 @@ cloudarch_20262.md
 
 [Announcing Amazon Managed Service for Apache Flink Renamed from Amazon Kinesis Data Analytics](https://aws.amazon.com/blogs/aws/announcing-amazon-managed-service-for-apache-flink-renamed-from-amazon-kinesis-data-analytics/)
 
-![Mandatory](../../../img/mandatory.png)[KDS:Handle duplicate records](https://docs.aws.amazon.com/streams/latest/dev/kinesis-record-processor-duplicates.html)
+![Mandatory](../../../img/mandatory.png)[KDS: Handle duplicate records](https://docs.aws.amazon.com/streams/latest/dev/kinesis-record-processor-duplicates.html)
 
 [LakeFormation:Federating into external data sources in the AWS Glue Data Catalog](https://docs.aws.amazon.com/lake-formation/latest/dg/federated-catalog-data-connection.html)
 
