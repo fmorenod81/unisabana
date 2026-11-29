@@ -1,4 +1,4 @@
-cloudarch_20261.md
+cloudarch_20262.md
 
 - [Mindmap](#mindmap)
 - [Presentaciones](#presentaciones)
@@ -36,12 +36,13 @@ cloudarch_20261.md
 
 ![Mandatory](../../../img/ppt.png)[Modulo 0: Introduccion al Curso](./m0_Intro_To_Course_v2_29102026.pdf)
 
-![Mandatory](../../../img/ppt.png)[Modulo 18: Diapositivos adicionales durante el curso](./m18_Additional_Slides_v1_24112026.pdf)
+![Mandatory](../../../img/ppt.png)[Modulo 18: Diapositivos adicionales durante el curso](./m18_Additional_Slides_v2_29112026.pdf)
 
 </details>
 
-
 * *Para los que ya tienen la certificacion y quieren ser eximidos del Examen Final*: Enviar correo a *francisco.moreno2@unisabana.edu.co* el link del badge del AWS SAA-C03 que tiene que estar vigente a la fecha del examen final, con copia a la facilitadora. Solicitando la *exencion del examen final* solamente.
+
+* Para aprovechar el acceso a la capa paga de Skill Builder (Plataforma de Entrenamiento) y los 4 vouchers gratuitos; en AWS Academy esta una seccion llamada *T&C Resources*, realizar ambas actividades. AWS Academy tiene la potestad de retirarla y modificarla a su discrecion.
 
 # Links Interesantes
 
@@ -55,16 +56,9 @@ cloudarch_20261.md
 
 ![Mandatory](../../../img/book.png)[AWS Certified Solutions Architect Study Guide with 900 Practice Test Questions, 4th Edition](https://learning-oreilly-com.ez.unisabana.edu.co/library/view/aws-certified-solutions/9781119982623/)
 
-
 ![Mandatory](../../../img/book.png)[AWS Cloud Computing Concepts and Tech Analogies](https://www-oreilly-com.ez.unisabana.edu.co/library/view/aws-cloud-computing/9781804611425/)
 
 ![Mandatory](../../../img/video.png)[Skill Builder - Offer for 12 months](https://explore.skillbuilder.aws/learn/signin)
-
-[Listado Oficial de AWS UG](https://builder.aws.com/community/user-groups)
-
-[AWS User Group Security Colombia - Globant](https://www.meetup.com/aws-user-group-security-colombia/)
-
-[AWS User Group AI Colombia - EPAM](https://www.meetup.com/ai-aws-colombia/events/313519159/)
 
 ## Module 2 - Introducing Cloud Architecting
 
@@ -74,7 +68,7 @@ cloudarch_20261.md
 
 ![Mandatory](../../../img/mandatory.png)[Region Selection](https://aws.amazon.com/blogs/architecture/what-to-consider-when-selecting-a-region-for-your-workloads/)
 
-[Well-Architected Framework - I](https://aws.amazon.com/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc&wa-guidance-whitepapers.sort-by=item.additionalFields.sortDate&wa-guidance-whitepapers.sort-order=desc)
+![Mandatory](../../../img/mandatory.png)[Well-Architected Framework - I](https://aws.amazon.com/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc&wa-guidance-whitepapers.sort-by=item.additionalFields.sortDate&wa-guidance-whitepapers.sort-order=desc)
 
 [Well-Architected Framework - II](https://www.wellarchitectedlabs.com/)
 
@@ -100,6 +94,10 @@ cloudarch_20261.md
 
 [AWS Local Zones vs Edge Locations (No Oficial) - I](https://stackoverflow.com/questions/70908862/aws-local-zone-vs-edge-locations)
 
+[AWS announces Local Zones in Latin America - Mar 2022](https://aws.amazon.com/blogs/publicsector/aws-announces-local-zones-latin-america/)
+
+[Now Open—AWS Local Zones in Bogotá, Colombia - Nov 2026](https://aws.amazon.com/blogs/infrastructure-sustainability/now-open-aws-local-zones-in-bogota-colombia/)
+
 ## Module 3 - Securing Access
 
 ![Mandatory](../../../img/mandatory.png)[Security Pillar - AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_identities_enforce_mechanisms.html)
@@ -112,7 +110,7 @@ cloudarch_20261.md
 
 [Client-Side Data Encryption for Amazon S3 Using the AWS SDK for Java](https://aws.amazon.com/blogs/aws/client-side-data-encryption-using-the-aws-sdk-for-java/)
 
-![Mandatory](../../../img/mandatory.png)[Differences between Entity (AuthN) and Identity (AuthZ)](https://stackoverflow.com/questions/65501903/difference-between-aws-iam-identity-and-entity)
+[Differences between Entity (AuthN) and Identity (AuthZ)](https://stackoverflow.com/questions/65501903/difference-between-aws-iam-identity-and-entity)
 
 [IAM on Wikipedia](https://en.wikipedia.org/wiki/Identity_and_access_management)
 
@@ -120,7 +118,7 @@ cloudarch_20261.md
 
 ![Mandatory](../../../img/mandatory.png)[Types of AWS Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html)
 
-[Use instance profiles from "Methods to assume a role"](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2_instance-profiles.html)
+![Mandatory](../../../img/mandatory.png)[Use instance profiles from "Methods to assume a role"](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2_instance-profiles.html)
 
 [No-Official Page - AWS Identity Federation Explained](https://youtu.be/Uv_bztUZfsg?t=121)
 
@@ -136,11 +134,11 @@ cloudarch_20261.md
 
 ![New](../../../img/new.png)[Amazon S3 Express One Zone storage class](https://aws.amazon.com/s3/storage-classes/express-one-zone/)
 
-![New](../../../img/new.png)[S3 Compare Pricing between storage classes](https://aws.amazon.com/es/s3/pricing/)
+![Mandatory](../../../img/mandatory.png)[S3 Compare Pricing between storage classes](https://aws.amazon.com/es/s3/pricing/)
 
-![New](../../../img/new.png)[Performance guidelines for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance-guidelines.html)
+[Performance guidelines for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance-guidelines.html)
 
-![New](../../../img/new.png)[Amazon Simple Storage Service endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/s3.html)
+![Mandatory](../../../img/mandatory.png)[Amazon Simple Storage Service endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/s3.html)
 
 ![New](../../../img/new.png)[Working with directory buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/directory-buckets-overview.html)
 
@@ -155,8 +153,6 @@ cloudarch_20261.md
 ![Mandatory](../../../img/mandatory.png)[S3 Is Not a Filesystem](https://www.lastweekinaws.com/blog/s3-is-not-a-filesystem-but-now-theres-one-in-front-of-it/)
 
 ![Mandatory](../../../img/mandatory.png)[Uploading and copying objects using multipart upload in Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html)
-
-[Demo S3 Transfer Acceleration](https://awsacademy.instructure.com/courses/108774/modules/items/10191003)
 
 ![Mandatory](../../../img/mandatory.png)[Strong Consistency](https://aws.amazon.com/s3/consistency/)
 
@@ -180,9 +176,9 @@ cloudarch_20261.md
 
 [AMI Creation: From Image Builder](https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html)
 
-![New](../../../img/commercial.png)[Opcion 1: Matilda Cloud](https://www.matildacloud.com/)
+![New](../../../img/commercial.png)[Option 1: Matilda Cloud](https://www.matildacloud.com/)
 
-![New](../../../img/commercial.png)[Opcion 2: Rackware](https://www.rackwareinc.com/rackware-platform/migration)
+![New](../../../img/commercial.png)[Option 2: Rackware](https://www.rackwareinc.com/rackware-platform/migration)
 
 ![Mandatory](../../../img/mandatory.png)[Amazon EC2 instance type naming conventions](https://docs.aws.amazon.com/ec2/latest/instancetypes/instance-type-names.html)
 
@@ -191,6 +187,8 @@ cloudarch_20261.md
 ![Mandatory](../../../img/video.png)[EC2 Instance Types | Your Ultimate Guide for AWS Certification!](https://youtu.be/NLcWdF3x0mw)
 
 [Dr. Mc Gift PX](https://amiryunas.medium.com/ec2-instance-types-a67e637d6aec)
+
+[FIGHT DR MCPXZ AU](https://www.logicata.com/blog/aws-ec2-everything-you-need-to-know-about-ec2-instances/)
 
 [AWS Compute Optimizer](https://aws.amazon.com/compute-optimizer/)
 
@@ -206,7 +204,7 @@ cloudarch_20261.md
 
 ![New](../../../img/new.png)[What’s New in AWS Free Tier (2025)](https://dev.to/aws-builders/whats-new-in-aws-free-tier-2025-2ba5)
 
-![Mandatory](../../../img/mandatory.png)[Depreceated: OpsWorks for Puppet and Chef - En Español](https://docs.aws.amazon.com/es_es/opsworks/latest/userguide/welcome.html)
+![Mandatory](../../../img/mandatory.png)[Re:Post Is AWS Ops works is reaching end of life ?](https://repost.aws/questions/QUmHQN4HGoQxav6nqlH-ZJIg/is-aws-ops-works-is-reaching-end-of-life)
 
 [Creating or deleting mount targets in a VPC: If the VPC has multiple subnets in an Availability Zone, you can create a mount target in only one of those subnets. All EC2 instances in the Availability Zone can share the single mount target](https://docs.aws.amazon.com/efs/latest/ug/manage-fs-access-create-delete-mount-targets.html)
 
@@ -232,17 +230,17 @@ cloudarch_20261.md
 
 ![Mandatory](../../../img/mandatory.png)[Amazon RDS FAQs - How many databases per instances?](https://aws.amazon.com/rds/faqs/#topic-0)
 
-![Mandatory](../../../img/mandatory.png)[READ: Parameter groups for Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithParamGroups.html)
+![Mandatory](../../../img/mandatory.png)[Parameter groups for Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithParamGroups.html)
 
-![Mandatory](../../../img/mandatory.png)[READ: Working with option groups - Additional Features](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithOptionGroups.html)
+![Mandatory](../../../img/mandatory.png)[Working with option groups - Additional Features](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithOptionGroups.html)
 
-![Mandatory](../../../img/mandatory.png)[READ: BD Parameter Groups for Aurora vs Cluster Parameter Groups](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/USER_WorkingWithParamGroups.html)
+![Mandatory](../../../img/mandatory.png)[BD Parameter Groups for Aurora vs Cluster Parameter Groups](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/USER_WorkingWithParamGroups.html)
 
 [Managing capacity automatically with Amazon RDS storage autoscaling](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.Autoscaling.html)
 
-![Mandatory](../../../img/mandatory.png)[READ: Failing over a Multi-AZ DB cluster for Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/multi-az-db-clusters-concepts-failover.html)
+![Mandatory](../../../img/mandatory.png)[Failing over a Multi-AZ DB cluster for Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/multi-az-db-clusters-concepts-failover.html)
 
-![Mandatory](../../../img/mandatory.png)[READ: Failing over a Multi-AZ DB instance for Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.Failover.html)
+![Mandatory](../../../img/mandatory.png)[Failing over a Multi-AZ DB instance for Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.Failover.html)
 
 [Improving application availability with Amazon RDS Proxy](https://aws.amazon.com/blogs/database/improving-application-availability-with-amazon-rds-proxy/)
 
@@ -310,7 +308,7 @@ cloudarch_20261.md
 
 [AWS Network Firewall](https://aws.amazon.com/network-firewall/)
 
-![Mandatory](../../../img/mandatory.png)[Explanation for NODATA in VPC Flow Logs if there is no data](https://repost.aws/questions/QUzKO-doLkRieaf0zWSn1ahg/explanation-for-nodata-in-vpc-flow-logs-if-there-is-no-data)
+[Explanation for NODATA in VPC Flow Logs if there is no data](https://repost.aws/questions/QUzKO-doLkRieaf0zWSn1ahg/explanation-for-nodata-in-vpc-flow-logs-if-there-is-no-data)
 
 [Getting started with Reachability Analyzer](https://docs.aws.amazon.com/vpc/latest/reachability/getting-started.html)
 
@@ -342,7 +340,7 @@ cloudarch_20261.md
 
 [Traffic encryption Options for Direct Connect](https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/traffic-encryption-options-direct-connect-ra.pdf)
 
-[BGP: AS Path Prepending - Un-official Blog](htps://blog.lacnic.net/un-necesario-rfc-sobre-bgp-as-path-prepending/)
+[BGP: AS Path Prepending - Un-official Blog](https://blog.lacnic.net/un-necesario-rfc-sobre-bgp-as-path-prepending/)
 
 ## Module 9 - Securing User, Application, and Data Access
 
@@ -354,7 +352,7 @@ cloudarch_20261.md
 
 ![Mandatory](../../../img/mandatory.png)[RBAC vs. ABAC: Definitions & When to Use](https://www.okta.com/identity-101/role-based-access-control-vs-attribute-based-access-control/)
 
-[Types of access control >> AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/access-control-types.html)
+[Tipos de control de acceso >> AWS Prescriptive Guidance](https://docs.aws.amazon.com/es_es/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/access-control-types.html)
 
 [Access to externally authenticated users (identity federation)](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_federated-users.html)
 
@@ -460,14 +458,6 @@ cloudarch_20261.md
 
 ## Module 14 - Building Serverless Architectures and Microservices
 
-![Mandatory](../../../img/mandatory.png)[Docker Mastery: with Kubernetes +Swarm from a Docker Captain](https://www.udemy.com/course/docker-mastery/?couponCode=AUGUST25-CLOUDNATIVE)
-
-![Mandatory](../../../img/mandatory.png)[Kubernetes Mastery: Hands-On Lessons From A Docker Captain](https://www.udemy.com/course/kubernetesmastery/?couponCode=PMNVD2525)
-
-![Mandatory](../../../img/mandatory.png)[Docker, de principiante a experto](https://www.udemy.com/course/docker-de-principiante-a-experto/?couponCode=PMNVD2525)
-
-![Mandatory](../../../img/mandatory.png)[Kubernetes, de principiante a experto](https://www.udemy.com/course/kubernetes-de-principiante-a-experto/?couponCode=PMNVD2525)
-
 ![Mandatory](../../../img/mandatory.png)[Obscure secret from AWS: Scaling up the Prime Video audio/video monitoring service and reducing costs by 90%](https://web.archive.org/web/20240325042615/https://www.primevideotech.com/video-streaming/scaling-up-the-prime-video-audio-video-monitoring-service-and-reducing-costs-by-90)
 
 [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
@@ -546,7 +536,7 @@ cloudarch_20261.md
 
 [Announcing Amazon Managed Service for Apache Flink Renamed from Amazon Kinesis Data Analytics](https://aws.amazon.com/blogs/aws/announcing-amazon-managed-service-for-apache-flink-renamed-from-amazon-kinesis-data-analytics/)
 
-![Mandatory](../img/mandatory.png)[KDS:Handle duplicate records](https://docs.aws.amazon.com/streams/latest/dev/kinesis-record-processor-duplicates.html)
+![Mandatory](../../../img/mandatory.png)[KDS:Handle duplicate records](https://docs.aws.amazon.com/streams/latest/dev/kinesis-record-processor-duplicates.html)
 
 [LakeFormation:Federating into external data sources in the AWS Glue Data Catalog](https://docs.aws.amazon.com/lake-formation/latest/dg/federated-catalog-data-connection.html)
 
