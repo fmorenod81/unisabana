@@ -38,6 +38,8 @@ cloudarch_20262.md
 
 ![Mandatory](../../../img/ppt.png)[Modulo 18: Diapositivos adicionales durante el curso](./m18_Additional_Slides_v2_29112026.pdf)
 
+![Mandatory](../../../img/book.png)[Prueba del Safe Browser Exam](./Test_SafeBrowserExam_v1_01122026.pdf)
+
 </details>
 
 * *Para los que ya tienen la certificacion y quieren ser eximidos del Examen Final*: Enviar correo a *francisco.moreno2@unisabana.edu.co* el link del badge del AWS SAA-C03 que tiene que estar vigente a la fecha del examen final, con copia a la facilitadora. Solicitando la *exencion del examen final* solamente.
