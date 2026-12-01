@@ -46,6 +46,8 @@ cloudarch_20262.md
 
 * Para aprovechar el acceso a la capa paga de Skill Builder (Plataforma de Entrenamiento) y los 4 vouchers gratuitos; en AWS Academy esta una seccion llamada *T&C Resources*, realizar ambas actividades. AWS Academy tiene la potestad de retirarla y modificarla a su discrecion.
 
+* Para los que van a ver Arquitectura de Software 2: Como requisito de nube, se espera: Montar una llave adicional a una instancia nube (otra KeyPair), lanzar procesos asincronicos en Linux usando CLI, Uso de un IaC o un buen CLI -corta vida en el lab AWS-, conocimiento intermedio de Docker CLI, comandos Git, conocimiento de Path Routing y Listeners en un ALB, conocimiento de ECS Cluster y definicion de servicios, como ejecutar un pipeline DevOps en Code Suite (CodePipeline, CodeBuild)
+
 # Links Interesantes
 
 ## Module 1 - Welcome Instructor
